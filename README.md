@@ -13,13 +13,7 @@
 [![License](https://img.shields.io/badge/License-GPLv3-blue?style=flat-square)](LICENSE)
 [![Releases](https://img.shields.io/github/v/release/1227akash/antigem-standalone?style=flat-square&label=Download)](https://github.com/1227akash/antigem-standalone/releases)
 
-[Download](https://github.com/1227akash/antigem-standalone/releases) · [Website](https://1227akash.github.io/antigem-standalone/) · [Docs & guides](https://1227akash.github.io/antigem-standalone/docs/) · [VS Code extension](https://github.com/1227akash/antigem-standalone_vscode_extension) · [Plugin SDK](extension_docs/README.md) · [User Guide](user_docs/README.md) · [Discord](https://discord.gg/pJvvTDTc6G) · [WhatsApp community](https://chat.whatsapp.com/IGQX8q9zSVV0RarG70sclV?s=cl&p=a&mlu=4&ilr=4)
-
-<br>
-
-[![Join the AntiGem Discord](https://img.shields.io/badge/Join%20the%20AntiGem%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/pJvvTDTc6G)
-
-**Get help, share what you build, request features and hear about new releases first.**
+[Download](https://github.com/1227akash/antigem-standalone/releases) · [Docs & guides](https://1227akash.github.io/antigem-standalone/docs/) · [VS Code extension](https://github.com/1227akash/antigem-standalone_vscode_extension) · [Plugin SDK](extension_docs/README.md) · [User Guide](user_docs/README.md)
 
 <br>
 
@@ -469,7 +463,7 @@ AntiGem comes in parts that link to each other:
 | Project | What it is | Repository |
 |---|---|---|
 | **AntiGem** (Android app) | The coding agents, a Linux terminal, an editor and a browser on your phone. With **Connect to PC** it also uses the agents of a PC that runs AntiGem for VS Code. | [1227akash/antigem-standalone](https://github.com/1227akash/antigem-standalone) |
-| **AntiGem for VS Code** | The same agents and chat in a VS Code sidebar. Its **Connect phone** lets the app on your phone use them. | [1227akash/antigem_vscode_extension](https://github.com/1227akash/antigem-standalone_vscode_extension) · install: [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=santoshkurmi.antigem-vscode-extension), [Open VSX](https://open-vsx.org/extension/1227akash/antigem-standalone-vscode-extension) |
+| **AntiGem for VS Code** | The same agents and chat in a VS Code sidebar. Its **Connect phone** lets the app on your phone use them. | [1227akash/antigem_vscode_extension](https://github.com/1227akash/antigem-standalone_vscode_extension) · install: [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=1227akash.antigem-vscode-extension), [Open VSX](https://open-vsx.org/extension/1227akash/antigem-standalone-vscode-extension) |
 | **AntiGem Browser Bridge** (Chrome extension) | Lets agents in AntiGem for VS Code use your real Chrome. Not needed by the Android app, which has its own browser. | [1227akash/antigem-standalone-browser-extension](https://github.com/1227akash/antigem-standalone-browser-extension) · not in the Chrome Web Store yet: installed with *Load unpacked* from AntiGem for VS Code |
 | **AntiGem Languages** | The app's translations, made by the people who use it and downloaded from **Settings → Language → Get more languages** (the app ships only English). Also the step-by-step guide to adding or improving a language, the file format and the check every translation passes. | [1227akash/antigem_languages](https://github.com/1227akash/antigem-standalone_languages) |
 | **AntiGem mini apps** | The official mini apps (Habits, Pocket Notes, Sky, Gallery, Focus, Dev Toolbox, Explorer, Showcase), installed from **Mini Apps → Get apps**. Also the guide to building and publishing your own: real app sources using every SDK feature, signed `.agapp` packages, the catalog format and the `agapp.mjs publish` tool. | [1227akash/antigem_mini_apps](https://github.com/1227akash/antigem-standalone_mini_apps) |
